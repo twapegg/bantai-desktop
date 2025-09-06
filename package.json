@@ -1,0 +1,54 @@
+{
+  "name": "bantai-front",
+  "version": "1.0.0",
+  "main": "src/electron/main.js",
+  "homepage": "./",
+  "scripts": {
+    "electron": "electron .",
+    "start": "concurrently \"npm run react\" \"npm run server\"",
+    "react": "set BROWSER=none && react-scripts start",
+    "server": "node src/server/api.js",
+    "build": "react-scripts build",
+    "dist": "npm run build && electron-builder",
+    "test": "react-scripts test"
+  },
+  "keywords": [
+    "electron",
+    "react",
+    "screenshot",
+    "cloudinary"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Desktop screenshot app with Cloudinary integration",
+  "dependencies": {
+    "cloudinary": "^2.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "electron": "^37.2.1",
+    "electron-builder": "^26.0.12",
+    "express": "^5.1.0",
+    "firebase": "^11.10.0",
+    "multer": "^2.0.1",
+    "node-fetch": "^2.7.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-scripts": "^5.0.1",
+    "sharp": "^0.34.3"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

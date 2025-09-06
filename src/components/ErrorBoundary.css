@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+.error-boundary {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #03585f 0%, #095c62 100%);
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.error-container {
+  background: rgba(238, 148, 113, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(238, 148, 113, 0.2);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(3, 88, 95, 0.3);
+  max-width: 500px;
+  text-align: center;
+  color: white;
+}
+
+.error-container h2 {
+  color: #ee9471;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.error-details {
+  margin: 20px 0;
+  text-align: left;
+}
+
+.error-details summary {
+  cursor: pointer;
+  padding: 8px;
+  background: rgba(238, 148, 113, 0.2);
+  border-radius: 4px;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.error-stack {
+  background: rgba(3, 88, 95, 0.3);
+  color: #f9fafb;
+  padding: 16px;
+  border-radius: 4px;
+  font-size: 12px;
+  overflow: auto;
+  max-height: 200px;
+}
+
+.error-retry-btn {
+  background: linear-gradient(135deg, #f1c3b1, #eea571);
+  color: #03585f;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.error-retry-btn:hover {
+  background: linear-gradient(135deg, #eea571, #f1c3b1);
+  transform: translateY(-1px);
+}
